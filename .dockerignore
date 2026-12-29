@@ -1,0 +1,15 @@
+.git
+.gitignore
+*.csv
+!sample_output.csv
+*.xlsx
+*.log
+debug_*.png
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.env
+Dockerfile
+.dockerignore

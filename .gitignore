@@ -1,0 +1,6 @@
+*.csv
+!sample_output.csv
+*.xlsx
+*.log
+debug_*.png
+__pycache__/
